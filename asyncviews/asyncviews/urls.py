@@ -21,5 +21,6 @@ from . import views
 
 urlpatterns = [
     path('admin/', admin.site.urls),
-    path('api/', views.async_view)
+    path('api/', views.async_view),
+    path("timer/", views.timer_view),
 ]
